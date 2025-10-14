@@ -45,3 +45,4 @@ ID,Title,Acceptance,Difficulty,Frequency,Leetcode Question Link
 28,Implement strStr(),34.5%,Easy,0.008476223285653011, https://leetcode.com/problems/implement-strstr
 16,3Sum Closest,46.0%,Medium,0.00714416326666986, https://leetcode.com/problems/3sum-closest
 1493,Longest Subarray of 1's After Deleting One Element,59.7%,Medium,0, https://leetcode.com/problems/longest-subarray-of-1s-after-deleting-one-element
+
