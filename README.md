@@ -1,5 +1,3 @@
-# describe what the readme does...
-
 | Company Name | Leetcode Question | Years of Experience |
 | :--- | --- | --- |
 | Accolite | [Replace the Substring for Balanced String](./accolite_alltime.csv#L2) | all time |
